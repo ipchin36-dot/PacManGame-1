@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+d1c6a16f4af585127c87e86cec3c3cef CMakeFiles/PacManGame_autogen
+0a0cb9c861fb221f5f10e4f5f757a835 PacManGame_autogen/EWIEGA46WW/qrc_res.cpp
+179bef1b1c1af0dbd39222d8d85f148e PacManGame_autogen/timestamp
