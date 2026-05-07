@@ -826,6 +826,7 @@ CMakeFiles/PacManGame.dir/mainwindow.cpp.obj: D:/QtProjects/homework2/PacManGame
   C:/Qt/6.8.3/mingw_64/include/QtCore/QSizeF \
   C:/Qt/6.8.3/mingw_64/include/QtCore/QTimer \
   C:/Qt/6.8.3/mingw_64/include/QtCore/QVariant \
+  C:/Qt/6.8.3/mingw_64/include/QtCore/QtMath \
   C:/Qt/6.8.3/mingw_64/include/QtCore/q20functional.h \
   C:/Qt/6.8.3/mingw_64/include/QtCore/q20iterator.h \
   C:/Qt/6.8.3/mingw_64/include/QtCore/q20memory.h \
@@ -2151,6 +2152,10 @@ C:/Qt/6.8.3/mingw_64/include/QtWidgets/qapplication.h:
 
 C:/Qt/6.8.3/mingw_64/include/QtCore/QVariant:
 
+C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/random:
+
+C:/Qt/6.8.3/mingw_64/include/QtCore/QtMath:
+
 C:/Qt/6.8.3/mingw_64/include/QtCore/qbasictimer.h:
 
 C:/Qt/6.8.3/mingw_64/include/QtGui/qpicture.h:
@@ -2174,7 +2179,5 @@ C:/Qt/6.8.3/mingw_64/include/QtWidgets/qlayoutitem.h:
 C:/Qt/6.8.3/mingw_64/include/QtWidgets/qmenu.h:
 
 C:/Qt/6.8.3/mingw_64/include/QtWidgets/qmenubar.h:
-
-C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/random:
 
 C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/mwaitintrin.h:

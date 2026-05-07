@@ -32,8 +32,9 @@ private slots:
     void on_btnDifficulty_clicked();
     void on_btnCharacter_clicked();
     void updateGame();
-
     void on_btnGo_clicked();
+    void on_btnEasy_clicked();
+    void on_btnHard_clicked();
 
 private:
     Ui::MainWindow *ui;
@@ -84,6 +85,12 @@ private:
     int curDir;
     bool isPaused=false;
     void moveGhosts();
+    int selectedDifficulty=1;
+    bool isHardMode;
+    int maxLevel;
+    void initGame();
+    int charIndex=0;
+    QString selectedPacmanPath=":/new/prefix1/pacman2";
 };
 #endif
 

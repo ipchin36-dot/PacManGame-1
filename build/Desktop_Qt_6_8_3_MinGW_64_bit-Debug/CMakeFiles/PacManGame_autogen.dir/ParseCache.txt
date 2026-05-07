@@ -393,6 +393,6 @@ D:/QtProjects/homework2/PacManGame/mainwindow.h
  mdp:C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
  mdp:D:/QtProjects/homework2/PacManGame/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/PacManGame_autogen/moc_predefs.h
  mdp:D:/QtProjects/homework2/PacManGame/mainwindow.h
-D:/QtProjects/homework2/PacManGame/main.cpp
 D:/QtProjects/homework2/PacManGame/mainwindow.cpp
  uic:ui_mainwindow.h
+D:/QtProjects/homework2/PacManGame/main.cpp

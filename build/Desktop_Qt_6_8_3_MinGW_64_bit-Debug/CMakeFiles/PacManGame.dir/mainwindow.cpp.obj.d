@@ -451,6 +451,8 @@ CMakeFiles/PacManGame.dir/mainwindow.cpp.obj: \
  C:/Qt/6.8.3/mingw_64/include/QtWidgets/qmessagebox.h \
  C:/Qt/6.8.3/mingw_64/include/QtWidgets/qdialog.h \
  C:/Qt/6.8.3/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
+ C:/Qt/6.8.3/mingw_64/include/QtCore/QtMath \
+ C:/Qt/6.8.3/mingw_64/include/QtCore/qmath.h \
  C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/random \
  C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/random.h \
  C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/opt_random.h \

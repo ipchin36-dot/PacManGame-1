@@ -29,22 +29,22 @@
 		],
 		"files" : 
 		[
-			"C:/Qt/6.8.3/mingw_64/lib/cmake/Qt6Core/Qt6CoreMacros.cmake",
+			"C:/Qt/6.8.3/msvc2022_64/lib/cmake/Qt6Core/Qt6CoreMacros.cmake",
 			"CMakeLists.txt",
-			"C:/Qt/6.8.3/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsTargets.cmake",
-			"C:/Qt/6.8.3/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake",
-			"build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake",
-			"C:/Qt/6.8.3/mingw_64/lib/cmake/Qt6Core/Qt6CoreTargets.cmake",
-			"C:/Qt/6.8.3/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfig.cmake",
-			"C:/Qt/6.8.3/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateTargets.cmake",
-			"C:/Qt/6.8.3/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateConfig.cmake",
+			"C:/Qt/6.8.3/msvc2022_64/lib/cmake/Qt6Widgets/Qt6WidgetsTargets.cmake",
+			"C:/Qt/6.8.3/msvc2022_64/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake",
+			"build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake",
+			"C:/Qt/6.8.3/msvc2022_64/lib/cmake/Qt6Core/Qt6CoreTargets.cmake",
+			"C:/Qt/6.8.3/msvc2022_64/lib/cmake/Qt6Core/Qt6CoreConfig.cmake",
+			"C:/Qt/6.8.3/msvc2022_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateTargets.cmake",
+			"C:/Qt/6.8.3/msvc2022_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateConfig.cmake",
 			"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake",
-			"C:/Qt/6.8.3/mingw_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake",
-			"C:/Qt/6.8.3/mingw_64/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake",
-			"C:/Qt/6.8.3/mingw_64/lib/cmake/Qt6Gui/Qt6GuiTargets.cmake",
-			"C:/Qt/6.8.3/mingw_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake",
-			"C:/Qt/6.8.3/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsDependencies.cmake",
-			"build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/.qtcreator/cmake-helper/qtcreator-project.cmake"
+			"C:/Qt/6.8.3/msvc2022_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake",
+			"C:/Qt/6.8.3/msvc2022_64/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake",
+			"C:/Qt/6.8.3/msvc2022_64/lib/cmake/Qt6Gui/Qt6GuiTargets.cmake",
+			"C:/Qt/6.8.3/msvc2022_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake",
+			"C:/Qt/6.8.3/msvc2022_64/lib/cmake/Qt6Widgets/Qt6WidgetsDependencies.cmake",
+			"build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/.qtcreator/cmake-helper/qtcreator-project.cmake"
 		],
 		"nodes" : 
 		[
@@ -54,7 +54,7 @@
 			{
 				"command" : 3,
 				"file" : 1,
-				"line" : 8,
+				"line" : 10,
 				"parent" : 0
 			},
 			{
@@ -78,13 +78,13 @@
 			{
 				"command" : 4,
 				"file" : 1,
-				"line" : 23,
+				"line" : 25,
 				"parent" : 0
 			},
 			{
 				"command" : 5,
 				"file" : 1,
-				"line" : 17,
+				"line" : 19,
 				"parent" : 0
 			},
 			{
@@ -289,15 +289,23 @@
 			"compileCommandFragments" : 
 			[
 				{
-					"fragment" : "-g -fdiagnostics-color=always"
+					"fragment" : "/DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd"
+				},
+				{
+					"backtrace" : 13,
+					"fragment" : "-Zc:__cplusplus"
+				},
+				{
+					"backtrace" : 13,
+					"fragment" : "-permissive-"
+				},
+				{
+					"backtrace" : 13,
+					"fragment" : "-utf-8"
 				}
 			],
 			"defines" : 
 			[
-				{
-					"backtrace" : 13,
-					"define" : "MINGW_HAS_SECURE_API=1"
-				},
 				{
 					"backtrace" : 13,
 					"define" : "QT_CORE_LIB"
@@ -305,10 +313,6 @@
 				{
 					"backtrace" : 6,
 					"define" : "QT_GUI_LIB"
-				},
-				{
-					"backtrace" : 13,
-					"define" : "QT_NEEDS_QMAIN"
 				},
 				{
 					"backtrace" : 42,
@@ -347,51 +351,60 @@
 			[
 				{
 					"backtrace" : 0,
-					"path" : "D:/QtProjects/homework2/PacManGame/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/PacManGame_autogen/include"
+					"path" : "D:/QtProjects/homework2/PacManGame/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/PacManGame_autogen/include"
 				},
 				{
 					"backtrace" : 13,
 					"isSystem" : true,
-					"path" : "C:/Qt/6.8.3/mingw_64/include/QtCore"
+					"path" : "C:/Qt/6.8.3/msvc2022_64/include/QtCore"
 				},
 				{
 					"backtrace" : 13,
 					"isSystem" : true,
-					"path" : "C:/Qt/6.8.3/mingw_64/include"
+					"path" : "C:/Qt/6.8.3/msvc2022_64/include"
 				},
 				{
 					"backtrace" : 13,
 					"isSystem" : true,
-					"path" : "C:/Qt/6.8.3/mingw_64/mkspecs/win32-g++"
+					"path" : "C:/Qt/6.8.3/msvc2022_64/mkspecs/win32-msvc"
 				},
 				{
 					"backtrace" : 6,
 					"isSystem" : true,
-					"path" : "C:/Qt/6.8.3/mingw_64/include/QtWidgets"
+					"path" : "C:/Qt/6.8.3/msvc2022_64/include/QtWidgets"
 				},
 				{
 					"backtrace" : 6,
 					"isSystem" : true,
-					"path" : "C:/Qt/6.8.3/mingw_64/include/QtGui"
+					"path" : "C:/Qt/6.8.3/msvc2022_64/include/QtGui"
 				}
 			],
 			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					13
+				],
+				"standard" : "17"
+			},
 			"sourceIndexes" : 
 			[
 				0,
 				1,
-				2
+				2,
+				8
 			]
 		}
 	],
 	"dependencies" : 
 	[
 		{
-			"backtrace" : 0,
-			"id" : "PacManGame_autogen::@6890427a1f51a3e7e1df"
+			"id" : "PacManGame_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
 		},
 		{
-			"id" : "PacManGame_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
+			"backtrace" : 0,
+			"id" : "PacManGame_autogen::@6890427a1f51a3e7e1df"
 		}
 	],
 	"id" : "PacManGame::@6890427a1f51a3e7e1df",
@@ -414,75 +427,70 @@
 		"commandFragments" : 
 		[
 			{
-				"fragment" : "-g",
+				"fragment" : "/DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -MDd",
 				"role" : "flags"
 			},
 			{
-				"fragment" : "-mwindows",
+				"fragment" : "/machine:x64 /debug /INCREMENTAL /subsystem:windows",
 				"role" : "flags"
 			},
 			{
 				"backtrace" : 6,
-				"fragment" : "C:\\Qt\\6.8.3\\mingw_64\\lib\\libQt6Widgets.a",
+				"fragment" : "C:\\Qt\\6.8.3\\msvc2022_64\\lib\\Qt6Widgetsd.lib",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 12,
-				"fragment" : "C:\\Qt\\6.8.3\\mingw_64\\lib\\libQt6Gui.a",
+				"fragment" : "C:\\Qt\\6.8.3\\msvc2022_64\\lib\\Qt6Guid.lib",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 13,
-				"fragment" : "C:\\Qt\\6.8.3\\mingw_64\\lib\\libQt6Core.a",
+				"fragment" : "C:\\Qt\\6.8.3\\msvc2022_64\\lib\\Qt6Cored.lib",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 18,
-				"fragment" : "-lmpr",
+				"fragment" : "mpr.lib",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 18,
-				"fragment" : "-luserenv",
+				"fragment" : "userenv.lib",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 28,
-				"fragment" : "-lmingw32",
-				"role" : "libraries"
-			},
-			{
-				"backtrace" : 28,
-				"fragment" : "C:\\Qt\\6.8.3\\mingw_64\\lib\\libQt6EntryPoint.a",
+				"fragment" : "C:\\Qt\\6.8.3\\msvc2022_64\\lib\\Qt6EntryPointd.lib",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 29,
-				"fragment" : "-lshell32",
+				"fragment" : "shell32.lib",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 39,
-				"fragment" : "-ld3d11",
+				"fragment" : "d3d11.lib",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 39,
-				"fragment" : "-ldxgi",
+				"fragment" : "dxgi.lib",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 39,
-				"fragment" : "-ldxguid",
+				"fragment" : "dxguid.lib",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 39,
-				"fragment" : "-ld3d12",
+				"fragment" : "d3d12.lib",
 				"role" : "libraries"
 			},
 			{
-				"fragment" : "-lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32",
+				"fragment" : "kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib",
 				"role" : "libraries"
 			}
 		],
@@ -503,7 +511,8 @@
 			[
 				0,
 				6,
-				7
+				7,
+				8
 			]
 		},
 		{
@@ -539,7 +548,8 @@
 			"name" : "CMake Rules",
 			"sourceIndexes" : 
 			[
-				8
+				9,
+				10
 			]
 		}
 	],
@@ -549,7 +559,7 @@
 			"backtrace" : 0,
 			"compileGroupIndex" : 0,
 			"isGenerated" : true,
-			"path" : "build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/PacManGame_autogen/mocs_compilation.cpp",
+			"path" : "build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/PacManGame_autogen/mocs_compilation.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
@@ -582,19 +592,32 @@
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
-			"path" : "build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/PacManGame_autogen/include/ui_mainwindow.h",
+			"path" : "build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/PacManGame_autogen/include/ui_mainwindow.h",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
-			"path" : "build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/PacManGame_autogen/timestamp",
+			"path" : "build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/PacManGame_autogen/timestamp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/PacManGame_autogen/EWIEGA46WW/qrc_res.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
-			"path" : "build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/PacManGame_autogen/timestamp.rule",
+			"path" : "build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/PacManGame_autogen/timestamp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/PacManGame_autogen/EWIEGA46WW/qrc_res.cpp.rule",
 			"sourceGroupIndex" : 5
 		}
 	],

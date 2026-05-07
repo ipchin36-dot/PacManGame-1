@@ -1,0 +1,8 @@
+D:/QtProjects/homework2/PacManGame/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/CMakeFiles/PacManGame.dir
+D:/QtProjects/homework2/PacManGame/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/CMakeFiles/edit_cache.dir
+D:/QtProjects/homework2/PacManGame/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/CMakeFiles/rebuild_cache.dir
+D:/QtProjects/homework2/PacManGame/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/CMakeFiles/list_install_components.dir
+D:/QtProjects/homework2/PacManGame/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/CMakeFiles/install.dir
+D:/QtProjects/homework2/PacManGame/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/CMakeFiles/install/local.dir
+D:/QtProjects/homework2/PacManGame/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/CMakeFiles/PacManGame_autogen_timestamp_deps.dir
+D:/QtProjects/homework2/PacManGame/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/CMakeFiles/PacManGame_autogen.dir

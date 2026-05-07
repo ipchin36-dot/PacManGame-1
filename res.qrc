@@ -1,5 +1,7 @@
 <RCC>
     <qresource prefix="/new/prefix1">
         <file alias="pacman2">pacman2.png</file>
+        <file>pacman3.png</file>
+        <file>pacman4.png</file>
     </qresource>
 </RCC>

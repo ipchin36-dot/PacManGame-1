@@ -71,6 +71,8 @@ include CMakeFiles/PacManGame.dir/flags.make
 PacManGame_autogen/EWIEGA46WW/qrc_res.cpp: D:/QtProjects/homework2/PacManGame/res.qrc
 PacManGame_autogen/EWIEGA46WW/qrc_res.cpp: CMakeFiles/PacManGame_autogen.dir/AutoRcc_res_EWIEGA46WW_Info.json
 PacManGame_autogen/EWIEGA46WW/qrc_res.cpp: D:/QtProjects/homework2/PacManGame/pacman2.png
+PacManGame_autogen/EWIEGA46WW/qrc_res.cpp: D:/QtProjects/homework2/PacManGame/pacman4.png
+PacManGame_autogen/EWIEGA46WW/qrc_res.cpp: D:/QtProjects/homework2/PacManGame/pacman3.png
 PacManGame_autogen/EWIEGA46WW/qrc_res.cpp: C:/Qt/6.8.3/mingw_64/bin/rcc.exe
 PacManGame_autogen/EWIEGA46WW/qrc_res.cpp: C:/Qt/6.8.3/mingw_64/bin/rcc.exe
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\QtProjects\homework2\PacManGame\build\Desktop_Qt_6_8_3_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic RCC for res.qrc"
