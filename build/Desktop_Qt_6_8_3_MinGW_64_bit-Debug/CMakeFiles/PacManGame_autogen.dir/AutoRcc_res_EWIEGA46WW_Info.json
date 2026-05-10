@@ -10,6 +10,9 @@
 	"INPUTS" : 
 	[
 		"D:/QtProjects/homework2/PacManGame/pacman2.png",
+		"D:/QtProjects/homework2/PacManGame/food3.png",
+		"D:/QtProjects/homework2/PacManGame/food1.png",
+		"D:/QtProjects/homework2/PacManGame/food2.png",
 		"D:/QtProjects/homework2/PacManGame/pacman4.png",
 		"D:/QtProjects/homework2/PacManGame/pacman3.png"
 	],

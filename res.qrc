@@ -3,5 +3,8 @@
         <file alias="pacman2">pacman2.png</file>
         <file>pacman3.png</file>
         <file>pacman4.png</file>
+        <file>food1.png</file>
+        <file>food2.png</file>
+        <file>food3.png</file>
     </qresource>
 </RCC>

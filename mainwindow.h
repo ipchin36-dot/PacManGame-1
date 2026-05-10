@@ -36,6 +36,8 @@ private slots:
     void on_btnEasy_clicked();
     void on_btnHard_clicked();
 
+    void on_btnNextToHowToPlay_clicked();
+
 private:
     Ui::MainWindow *ui;
     int pacmanX = 1;
@@ -91,6 +93,19 @@ private:
     void initGame();
     int charIndex=0;
     QString selectedPacmanPath=":/new/prefix1/pacman2";
+    bool isInvincible=false;
+    int invincibleTimer=0;
+    void checkAndSpawnProp();
+    struct Prop{
+        int x,y;
+        int type;
+        bool active=false;
+    };
+    Prop gameProp;
+    bool isSpeedUp=false;
+    QTimer *speedUpTimer;
+    void movePacman();
+    bool isGhostFrozen=false;
 };
 #endif
 
